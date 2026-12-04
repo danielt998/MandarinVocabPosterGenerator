@@ -1,4 +1,6 @@
 *.class
+output_page_*.jpg
+hsk6_output_image.jpg
 
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
